@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+
+<users>
+    <user>
+        <id>1</id>
+        <name>Aman Sharma</name>
+        <role>Student</role>
+        <department>IT</department>
+        <email>aman.sharma@example.com</email>
+    </user>
+    <user>
+        <id>2</id>
+        <name>Neha Kapoor</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>neha.kapoor@example.com</email>
+    </user>
+    <user>
+        <id>3</id>
+        <name>Rohit Menon</name>
+        <role>Faculty</role>
+        <department>ECE</department>
+        <email>rohit.menon@example.com</email>
+    </user>
+    <user>
+        <id>4</id>
+        <name>Sanya Iyer</name>
+        <role>Student</role>
+        <department>EEE</department>
+        <email>sanya.iyer@example.com</email>
+    </user>
+    <user>
+        <id>5</id>
+        <name>Vivek Gupta</name>
+        <role>Faculty</role>
+        <department>CIVIL</department>
+        <email>vivek.gupta@example.com</email>
+    </user>
+    <user>
+        <id>6</id>
+        <name>Priya Nair</name>
+        <role>Student</role>
+        <department>MECH</department>
+        <email>priya.nair@example.com</email>
+    </user>
+    <user>
+        <id>7</id>
+        <name>Karthik Reddy</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>karthik.reddy@example.com</email>
+    </user>
+    <user>
+        <id>8</id>
+        <name>Shreya Das</name>
+        <role>Faculty</role>
+        <department>IT</department>
+        <email>shreya.das@example.com</email>
+    </user>
+    <user>
+        <id>9</id>
+        <name>Aditya Singh</name>
+        <role>Student</role>
+        <department>ECE</department>
+        <email>aditya.singh@example.com</email>
+    </user>
+    <user>
+        <id>10</id>
+        <name>Megha Jain</name>
+        <role>Faculty</role>
+        <department>CSE</department>
+        <email>megha.jain@example.com</email>
+    </user>
+</users>
